@@ -18,7 +18,6 @@ export default function PrivacyPolicy() {
           name="keywords"
           content="Risezonic, Privacy Policy, Digital Marketing"
         />
-        <link rel="canonical" href="https://www.risezonic.com/privacy-policy" />
       </Helmet>
       <NavForOther />
       <div className="pt-32 pb-16 min-h-screen bg-gray-50 font-body">

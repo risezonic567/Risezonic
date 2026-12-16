@@ -2,6 +2,8 @@ import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import NavForOther from "../components/NavForOther";
 import { Helmet } from "react-helmet-async";
+import NotFound from "./NotFound";
+import Canonical from "../components/Canonical";
 
 export default function BlogDetail() {
   const { url } = useParams();
@@ -31,12 +33,12 @@ export default function BlogDetail() {
   if (loading)
     return <div className="text-center p-8">Loading...</div>;
 
-  if (!blog)
-    return <div className="text-center p-8">Blog not found.</div>;
+  if (!blog) return <NotFound />;
 
   return (
     <>
       <NavForOther />
+      <Canonical />
 
       <Helmet>
         <title>{blog.metatitle}</title>
@@ -44,7 +46,6 @@ export default function BlogDetail() {
         <meta name="keywords" content={blog.metakeywords} />
         <meta property="og:title" content={blog.metatitle} />
         <meta property="og:description" content={blog.metadescription} />
-        <link rel="canonical" href={blog.metacanonical} />
       </Helmet>
 
       <div className="max-w-4xl mx-auto px-4 py-8 pt-28">

@@ -1,81 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://www.risezonic.com/</loc>
-  <lastmod>2025-09-11T04:39:31+00:00</lastmod>
-</url>
-<url>
-<loc>https://www.risezonic.com/</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>1.0000</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/about-us</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/what-we-do</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/package</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/our-services</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/contact-us</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/blogs</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/airisezonic</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/gallery</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/privacy-policy</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/blog/how-artificial-intelligence-is-revolutionizing-digital-marketing</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/blog/growth-manufacturing-industries</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://www.risezonic.com/term-condition</loc>
-<lastmod>2026-08-31T09:26:59+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.risezonic.com/</loc></url>
+  <url><loc>https://www.risezonic.com/about-us</loc></url>
+  <url><loc>https://www.risezonic.com/what-we-do</loc></url>
+  <url><loc>https://www.risezonic.com/our-services</loc></url>
+  <url><loc>https://www.risezonic.com/contact-us</loc></url>
+  <url><loc>https://www.risezonic.com/blogs</loc></url>
+  <url><loc>https://www.risezonic.com/package</loc></url>
+  <url><loc>https://www.risezonic.com/privacy-policy</loc></url>
+  <url><loc>https://www.risezonic.com/newsandmedia</loc></url>
+  <url><loc>https://www.risezonic.com/dailynewspage</loc></url>
+  <url><loc>https://www.risezonic.com/term-condition</loc></url>
+  <url><loc>https://www.risezonic.com/blog/how-artificial-intelligence-is-revolutionizing-digital-marketing</loc></url>
+  <url><loc>https://www.risezonic.com/blog/growth-manufacturing-industries</loc></url>
+  <url><loc>https://www.risezonic.com/blog/how-performance-marketing-lead-generation-work-together-to-grow-your-business</loc></url>
 </urlset>

@@ -254,7 +254,7 @@ export default function Navbar2() {
                 Contact
               </Link>
             </li>
-            <li className="flex items-center gap-2">
+            {/* <li className="flex items-center gap-2">
               <RiGalleryFill />
               <Link
                 to="/gallery"
@@ -262,7 +262,7 @@ export default function Navbar2() {
               >
                 Gallery
               </Link>
-            </li>
+            </li> */}
             {/* <li className="flex items-center gap-2">
               <FaNewspaper />
               <Link

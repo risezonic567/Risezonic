@@ -58,10 +58,6 @@ const MediaPage = () => {
           content="Stay updated with the latest news, media features, and press releases from Risezonic. A leading marketing agency in Delhi."
         />
         <meta name="keywords" content="Risezonic" />
-        <link
-          rel="canonical "
-          href="https://www.risezonic.com/news-and-media"
-        />
       </Helmet>
       <NavForOther />
       <div className="pt-28">

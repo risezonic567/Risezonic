@@ -36,7 +36,6 @@ const ContactUs = () => {
           content="Get in touch with a digital marketing expert at Risezonic. See how we can help boost your online presence and drive real business growth."
         />
         <meta name="keywords" content="Digital Marketing Experts." />
-        <link rel="canonical" href="https://www.risezonic.com/contact-us" />
       </Helmet>
 
       <NavForOther />
