@@ -42,10 +42,6 @@ export default function Services() {
           property="og:description"
           content="Affordable digital marketing services for small businesses. Risezonic delivers result-driven SEO, PPC, SMM, and web strategies to grow your online presence."
         />
-        <link
-          rel="canonical"
-          href="https://www.risezonic.com/our-services"
-        />
         <script type="application/ld+json">
           {`{
             "@context": "https://schema.org",

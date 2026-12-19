@@ -48,8 +48,6 @@ export default function Home() {
           content="Risezonic is an affordable digital marketing agency in Delhi NCR. offering expert SEO, social media, PPC, ads, and web solutions to help your business growth."
         />
 
-        <link rel="canonical" href="https://www.risezonic.com/" />
-
         <script type="application/ld+json">
           {`{
             "@context": "https://schema.org",

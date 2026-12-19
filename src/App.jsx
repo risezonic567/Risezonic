@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import { useEffect, lazy, Suspense } from "react";
@@ -7,6 +7,8 @@ import "aos/dist/aos.css";
 import WhatsAppSticky from "./components/WhatsappSticky";
 import Loader from "./Pages/Loader";
 import TermConditions from "./components/TermConditions";
+import NotFound from "./Pages/NotFound";
+import { CanonicalRoute } from "./components/Canonical";
 
 // Lazy load pages
 const Home = lazy(() => import("./Pages/Home"));
@@ -17,7 +19,7 @@ const Blog = lazy(() => import("./Pages/Blog"));
 const BlogDetail = lazy(() => import("./Pages/BlogDetails"));
 const ContactUs = lazy(() => import("./Pages/ContactUs"));
 // const Career = lazy(() => import("./Pages/Career"));
-const Gallery = lazy(() => import("./Pages/Gallery"));
+// const Gallery = lazy(() => import("./Pages/Gallery"));
 const Package = lazy(() => import("./Pages/Package"));
 const PrivacyPolicy = lazy(() => import("./Pages/PrivacyPolicy"));
 const MediaPage = lazy(() => import("./Pages/MediaPage"));
@@ -44,22 +46,25 @@ function App() {
       {/* Suspense for fallback UI during lazy loading */}
       <Suspense fallback={<Loader />}>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about-us" element={<About />} />
-          <Route path="/what-we-do" element={<WhatWeDo />} />
-          <Route path="/our-services" element={<Services />} />
+          <Route element={<CanonicalRoute />}>
+            <Route path="/" element={<Home />} />
+            <Route path="/about-us" element={<About />} />
+            <Route path="/what-we-do" element={<WhatWeDo />} />
+            <Route path="/our-services" element={<Services />} />
+            <Route path="/blogs" element={<Blog />} />
+            <Route path="/contact-us" element={<ContactUs />} />
+            <Route path="/package" element={<Package />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/newsandmedia" element={<MediaPage />} />
+            <Route path="/dailynewspage" element={<DailyNewsPage />} />
+            <Route path="/term-condition" element={<TermConditions />} />
+          </Route>
           <Route path="/our-services/:url" element={<ServiceDetail />} />
-          <Route path="/blogs" element={<Blog />} />
           <Route path="/blog/:url" element={<BlogDetail />} />
-          <Route path="/contact-us" element={<ContactUs />} />
           {/* <Route path="/career" element={<Career />} /> */}
-          <Route path="/gallery" element={<Gallery />} />
-          <Route path="/package" element={<Package />} />
-          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          <Route path="/newsandmedia" element={<MediaPage />} />
-          <Route path="/dailynewspage" element={<DailyNewsPage />} />
-          <Route path="/term-condition" element={<TermConditions />} />
-
+          {/* <Route path="/gallery" element={<Gallery />} /> */}
+          <Route path="/index.html" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFound />} />
 
         </Routes>
       </Suspense>

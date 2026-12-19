@@ -23,7 +23,7 @@ const Gallery = () => {
           content="Explore our gallery to see the creative work and success stories crafted by Risezonic, your trusted digital marketing services."
         />
         <meta name="keywords" content="Risezonic." />
-        <link rel="canonical " href="https://www.risezonic.com/gallery" />
+        {/* <link rel="canonical " href="https://www.risezonic.com/gallery" /> */}
       </Helmet>
       <NavForOther />
       <div className="min-h-screen bg-gray-100 py-12 px-4 pt-28">

@@ -4,10 +4,13 @@ import NavForOther from "../components/NavForOther";
 import Loader from "../components/Loader";
 import { Helmet } from "react-helmet-async";
 import BackButton from "../components/BackButton";
+import NotFound from "./NotFound";
+import Canonical from "../components/Canonical";
 
 export default function ServiceDetail() {
   const { url } = useParams();
   const [service, setService] = useState(null);
+  const [loading, setLoading] = useState(true);
   const fetchdata = "/data/services.json";
 
   useEffect(() => {
@@ -15,23 +18,27 @@ export default function ServiceDetail() {
   }, []);
   useEffect(() => {
     const fetchService = async () => {
-      const res = await fetch(
-        // "https://risezonic2025backend.onrender.com/api/services/"
-        fetchdata
-      );
-      const data = await res.json();
-      const found = data.find((item) => item.url === url);
-      setService(found);
+      try {
+        const res = await fetch(fetchdata);
+        const data = await res.json();
+        const found = data.find((item) => item.url === url);
+        setService(found);
+      } catch (error) {
+        console.error("Failed to fetch service:", error);
+      } finally {
+        setLoading(false);
+      }
     };
     fetchService();
   }, [url]);
 
-  if (!service)
+  if (loading)
     return (
       <div className="p-8 flex h-screen items-center justify-center text-center ">
         <Loader />
       </div>
     );
+  if (!service) return <NotFound />;
 
   return (
     <>
@@ -41,10 +48,10 @@ export default function ServiceDetail() {
         <meta name="keywords" content={service.metakeywords} />
         <meta property="og:title" content={service.metatitle} />
         <meta property="og:description" content={service.metadescription} />
-        <link rel="canonical" href={service.metacanonical} />
       </Helmet>
 
       <NavForOther />
+      <Canonical />
 
       <article className="pt-28 bg-white ">
         <section className="max-w-7xl mx-auto px-4 py-8">

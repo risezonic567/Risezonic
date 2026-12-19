@@ -51,7 +51,6 @@ export default function About() {
             property="og:description"
             content="Discover our latest offerings at Risezonic."
           />
-          <link rel="canonical" href="https://www.risezonic.com/about-us" />
       </div> */}
       <Helmet>
         <title> About Risezonic | Trusted Digital Marketing services Company in Delhi.</title>
@@ -68,8 +67,6 @@ export default function About() {
           property="og:description"
           content="Learn more about Risezonic—Delhi’s leading digital marketing services company. how we help businesses thrive online."
          />
-        <link rel="canonical" href="https://www.risezonic.com/about-us" />
-
         <script type="application/ld+json">
           {`{
             "@context": "https://schema.org",

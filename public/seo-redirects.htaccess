@@ -1,0 +1,5 @@
+# Copy these rules into the site's active .htaccess before the React SPA fallback.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^[Ii]ndex\.html$ https://www.risezonic.com/ [R=301,L]
+</IfModule>

@@ -1,10 +1,12 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import NavForOther from "./NavForOther";
+import Canonical from "./Canonical";
 
 export default function TermsConditions() {
   return (
     <>
+        <Canonical />
         <NavForOther />
     
     <div className="max-w-5xl mt-16 mx-auto px-4 py-10">
@@ -157,7 +159,7 @@ export default function TermsConditions() {
         <p>
           <strong>RISEZONIC</strong>
         </p>
-        <p>Website: <Link to="www.risezonic.com" className="text-blue-600">www.risezonic.com</Link></p>
+        <p>Website: <Link to="https://www.risezonic.com" className="text-blue-600">www.risezonic.com</Link></p>
         <p>Email: <Link to="mailto:info@risezonic.com">info@risezonic.com</Link></p>
       </Section>
 
